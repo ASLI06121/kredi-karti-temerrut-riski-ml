@@ -1,0 +1,8 @@
+SINIFLANDIRMA (F1-macro, 5-kat CV)
+  LogisticRegression     0.7028 ± 0.0087
+  RandomForest           0.7511 ± 0.0072
+  HistGradientBoosting   0.7665 ± 0.0090
+REGRESYON (R², 5-kat CV)
+  Ridge                  0.2118 ± 0.7773
+  RandomForest           0.7895 ± 0.0249
+  HistGradientBoosting   0.8231 ± 0.0180
